@@ -151,4 +151,24 @@ title: Essays
     </div>
   </article>
 
+  <article class="essay-card">
+    <img src="/images/essays/eliminating-UUT-cover.png"
+         alt="Eliminating Unit Under Test short circuits during acceptance testing: A simple solution to a recurring problem"
+         loading="lazy">
+    <h2>Eliminating Unit Under Test short circuits during acceptance testing</h2>
+    <div class="essay-content">
+      <p>
+        This essay outlines the process of eliminating short-circuit damage to a printed circuit board assembly (PCBA) in an Acceptance Test Procedure (ATP) tester. It briefly describes the root cause investigation, followed by the development and verification of a First Mate Last Break (FMLB) test cable and its implementation in production.
+      </p>
+      <div class="essay-button">
+        <a href="/pdfs/eliminating-unit-under-test-short-circuits-during-acceptance-testing.pdf"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+          Read Eliminating UUT Short Circuits
+        </a>
+      </div>
+    </div>
+  </article>
+
 </div>
