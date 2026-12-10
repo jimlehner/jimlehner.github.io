@@ -75,7 +75,7 @@
 
 <div class="math-matters-grid">
 
-    {{ $articles := site.Data.mathmatters }}
+    {{ $articles := hugo.Data.mathmatters }}
 
     {{ with $articles }}
         {{ range first 10 . }}
